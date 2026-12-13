@@ -2,7 +2,7 @@
 
 A modular Verilog prototype exploring adaptive precision, delta encoding, and packetized industrial telemetry. MATLAB generates synthetic pressure, flow, and vibration signals, drives Icarus Verilog simulations, and inspects the resulting traces and packets.
 
-**Current status: RTL simulation prototype.** T
+**Current status: RTL simulation prototype.** 
 ## What is implemented
 
 The active datapath in [`rtl/tcc_top.v`](rtl/tcc_top.v) connects six processing stages:
